@@ -1,0 +1,5 @@
+# runtime logs / crash reports
+/crash_veh.txt
+/kaentake.log
+*.log
+/_gitpush*.log
